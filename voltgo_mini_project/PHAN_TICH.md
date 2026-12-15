@@ -1,7 +1,7 @@
 # PHÂN TÍCH VÀ THIẾT KẾ – MINI PROJECT VOLTGO STATION
 
-- **Họ tên:** (bổ sung)
-- **Lớp:** (bổ sung)
+- **Họ tên:** Vũ Lê Minh Hiếu
+- **Lớp:** CNTT1
 - **Link repository:** (bổ sung sau khi tạo repository)
 - **Máy đo (CPU, hệ điều hành) và phiên bản Python:** AMD Ryzen 7 H 255 w/ Radeon 780M Graphics; Windows 11 Home; Python 3.14.6
 

@@ -4,7 +4,7 @@
 
 | STT | Công cụ | Link chia sẻ | Dùng cho mục nào |
 |---|---|---|---|
-| 1 | Copilot trong VS Code (phiên này) | (https://github.com/TaluSanah/CNTT1_IT301_Session11_mini/blob/main/voltgo_mini_project) | Hỗ trợ Phần 2: điều phối trạm, tính tiền đệ quy, đo hiệu năng, sửa hàm lọc phiên và hoàn thiện menu; hỗ trợ điền phần phân tích kỹ thuật |
+| 1 | Copilot trong VS Code (phiên này) |  | Hỗ trợ Phần 2: điều phối trạm, tính tiền đệ quy, đo hiệu năng, sửa hàm lọc phiên và hoàn thiện menu; hỗ trợ điền phần phân tích kỹ thuật |
 
 ## 2. Giữ – sửa – loại bỏ (ai_thong_ke.py)
 
